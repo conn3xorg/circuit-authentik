@@ -177,7 +177,7 @@ A change to any input restarts the containers it touches.
 
 ## Requirements
 
-Requires Conn3x v0.6.9 or later and systemd on each host, with 2 CPU cores and 2 GB of memory (see [Memory](#memory)), and room for the 1.4 GB image. The image is built for amd64 and arm64. Each host needs to reach its package mirror and `ghcr.io`, and a PostgreSQL 14 to 18. `conn3x init` fetches circuit-podman from GitHub.
+Requires Conn3x v0.28.0 or later and systemd on each host, with 2 CPU cores and 2 GB of memory (see [Memory](#memory)), and room for the 1.4 GB image. The image is built for amd64 and arm64. Each host needs to reach its package mirror and `ghcr.io`, and a PostgreSQL 14 to 18. `conn3x init` fetches circuit-podman from GitHub.
 
 ## Tested on
 
