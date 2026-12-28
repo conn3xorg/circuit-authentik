@@ -32,7 +32,7 @@ locals {
 
 # PostgreSQL on the same host, listening only on localhost.
 module "postgres" {
-  source = "github.com/conn3xorg/circuit-postgres?ref=v0.2.0"
+  source = "github.com/conn3xorg/circuit-postgres?ref=v0.6.2"
 
   hosts                = local.host
   ssh_port             = var.port
